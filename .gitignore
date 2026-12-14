@@ -1,9 +1,44 @@
+# Operating system and editor files
 .DS_Store
-uploads
-node_modules
-package-lock.json
-plugins
-wp-admin
-wp-includes
-htaccess
-/backup
+*.swp
+*.swo
+*~
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+.npmrc
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local WordPress configuration and runtime data
+/wp-config.php
+/.htaccess
+/backup.htaccess
+/uploads/
+/backup/
+/debug.log
+*.log
+*.sql
+*.sql.gz
+*.dump
+*.sqlite
+*.db
+
+# Local dependencies and generated files
+/node_modules/
+/vendor/
+/fonts/
+/.phpcs-cache
+/coverage/
+
+# WordPress installation directories should not live in the theme repository
+/plugins/
+/wp-admin/
+/wp-includes/
